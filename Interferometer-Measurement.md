@@ -59,3 +59,16 @@ Main methods involved:
 - User can stop the stream or close the application.
 - Recording and streaming threads are terminated.
 - Device connection is closed gracefully.
+
+## 📂 Output
+
+- Data saved as .aws (Attocube Wave software format).
+- Associated metadata: axis, frequency, time, and labels.
+- Optionally, data is synchronized with the motor cycle if recording is enabled during motion.
+
+## 🧠 Design Highlights
+
+- Threaded: streaming and logging run on background threads for GUI responsiveness.
+- PyQt Timer: updates the real-time plot at 1ms intervals.
+- Real-Time Plotting: uses a sliding buffer (`self.disp_vec`) for continuous display.
+- Synchronization: can be triggered automatically when motor or Agilent cycles start.
