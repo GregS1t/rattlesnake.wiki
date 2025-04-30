@@ -10,16 +10,11 @@
 
 From the Motor > Cycle Tab, the user sets:
 - `Number of cycles`: how many times the movement pattern should repeat.
--Number of steps: how far the motor should move in each direction.
+- `Number of steps`: how far the motor should move in each direction.
+- `Dwell time`: pause duration between movements.
+- `Cycle type`:
+-- `Up`: always move forward,
+-- `Down`: always move backward,
+-- `Up/Down`: alternate directions (forward and backward).
 
-    Dwell time: pause duration between movements.
-
-    Cycle type:
-
-        Up: always move forward,
-
-        Down: always move backward,
-
-        Up/Down: alternate directions (forward and backward).
-
-    Record at start: checkbox to start the interferometer stream automatically during cycling.
+- `Record at start`: checkbox to start the interferometer stream automatically during cycling.
