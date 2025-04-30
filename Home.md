@@ -12,5 +12,5 @@ So far, there are three instruments:
 
 ## To add new instruments 
 
-Here is the short note to help to start adding a new instrument. Off course, every snippets of code must be customized to your device: https://github.com/GregS1t/rattlesnake/wiki/10.-Adding-a-New-Instrument-to-RATTLE-SNAKE
+Here is the short note to help to start adding a new instrument. Off course, every snippets of code must be customized to your device: https://github.com/GregS1t/rattlesnake/wiki/10.-Adding-a-new-instrument-to-RATTLESNAKE
 
