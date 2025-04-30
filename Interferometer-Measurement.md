@@ -5,6 +5,12 @@ The **Attocube IDS3010** is used to precisely measure displacement (e.g., of a m
 
 ## Device documentation
 
+https://www.attocube.com/en/products/laser-displacement-sensor/displacement-measuring-interferometer
+
+As said somewhere else, to have the full control of the interferometer from you python script, you need to buy the right to ATTOCUBE Customer service.
+
+
+
 # ⚙️ User-Controlled Workflow in the GUI
 
 From the Interferometer tab, the user can:
